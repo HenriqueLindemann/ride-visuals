@@ -418,7 +418,7 @@ test('edge-case scores: flat flyover, 12-month portrait strata, and multi-ride s
     story: {
       home: [7.76, 49.44],
       floors,
-      opening: {label: '120 rides · Jan — Dec 2026', text: 'Kaiserslautern'},
+      opening: {label: '120 rides, Jan — Dec 2026', text: 'Kaiserslautern'},
       stats: [
         {label: 'Rides', value: '120'},
         {label: 'Distance', value: '9,400', unit: 'km'},
@@ -495,9 +495,9 @@ test('edge-case scores: flat flyover, 12-month portrait strata, and multi-ride s
       totalM: 80_000,
       totalKm: 80,
       rides: manyRides,
-      opening: {label: '40 rides · 80 km', text: 'Kaiserslautern'},
+      opening: {label: '40 rides, 80 km', text: 'Kaiserslautern'},
       counter: {label: 'Combined distance', unit: 'km'},
-      ending: {label: '40 rides · 80 km', text: '80 km toward Heidelberg.', accent: 'Heidelberg'},
+      ending: {label: '40 rides, 80 km', text: '80 km toward Heidelberg.', accent: 'Heidelberg'},
       destination: {name: 'Heidelberg', at: [7.81, 49.44], distanceM: 120_000},
     },
   });

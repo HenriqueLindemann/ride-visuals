@@ -9,12 +9,12 @@ telemetry. A small tool born from a personal archive, shared for anyone who
 wants to see their rides differently.
 
 <p align="center">
-  <a href="#in-3d">3D</a> ·
-  <a href="#in-2d">2D</a> ·
-  <a href="#overlays">Overlays</a> ·
-  <a href="#what-it-makes">What it makes</a> ·
-  <a href="#start">Start</a> ·
-  <a href="#choose-what-to-render">Customize</a> ·
+  <a href="#in-3d">3D</a>&emsp;
+  <a href="#in-2d">2D</a>&emsp;
+  <a href="#overlays">Overlays</a>&emsp;
+  <a href="#what-it-makes">What it makes</a>&emsp;
+  <a href="#start">Start</a>&emsp;
+  <a href="#choose-what-to-render">Customize</a>&emsp;
   <a href="#license">License</a>
 </p>
 
@@ -27,7 +27,7 @@ wants to see their rides differently.
   <img src="showcase/strata.gif" width="49%" alt="A season in 3D: rides stacked as floors, one per month, over the home region"><br>
   <img src="showcase/stretch.gif" width="49%" alt="A season in 3D: the rides laid end to end across the globe">
   <img src="showcase/ascent.gif" width="49%" alt="All years in 3D: the archive's climbing as one profile, year by year, beside landmarks at true scale"><br>
-  <sub>Terrain: Mapzen Terrain Tiles · Map data © OpenMapTiles © OpenStreetMap contributors</sub>
+  <sub>Terrain: Mapzen Terrain Tiles; map data © OpenMapTiles © OpenStreetMap contributors</sub>
 </p>
 
 | Scene | |

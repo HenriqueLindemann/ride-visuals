@@ -96,8 +96,8 @@ export const ActivityClean = (props: ActivityRenderSpec) => {
               lineHeight: 1.3,
             }}
           >
-            {props.activity.date ? `${date(props.activity.date)} · ` : ''}
-            {number(props.summary.distanceKm, 1)} km · +{number(props.summary.elevationGainM)} m
+            {props.activity.date ? `${date(props.activity.date)}, ` : ''}
+            {number(props.summary.distanceKm, 1)} km, +{number(props.summary.elevationGainM)} m
           </div>
         </div>
       </div>

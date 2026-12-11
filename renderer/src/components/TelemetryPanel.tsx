@@ -219,8 +219,8 @@ export const TelemetryPanel = ({spec, point, progress, theme, vertical}: Props) 
           lineHeight: 1.3,
         }}
       >
-        {spec.activity.date ? `${date(spec.activity.date)} · ` : ''}
-        {number(spec.summary.distanceKm, 1)} km · +{number(spec.summary.elevationGainM)} m
+        {spec.activity.date ? `${date(spec.activity.date)}, ` : ''}
+        {number(spec.summary.distanceKm, 1)} km, +{number(spec.summary.elevationGainM)} m
       </div>
     </div>
   );

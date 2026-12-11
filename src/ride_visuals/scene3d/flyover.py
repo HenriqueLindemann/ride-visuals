@@ -955,7 +955,7 @@ def build_flyover_spec(  # noqa: PLR0913, PLR0915
                 "endM": round(climb.end_m, 1),
                 "hero": climb == hero,
                 # The climb summed up under its trace once the summit is reached.
-                "summary": f"{i18n.number(climb.length_m / 1000.0, 1)} km · {i18n.number(climb.grade_pct, 1)}%",
+                "summary": f"{i18n.number(climb.length_m / 1000.0, 1)} km, {i18n.number(climb.grade_pct, 1)}%",
                 "trace": trace is not None,
                 # Metres above the climb's foot along it (evenly spaced), for its trace.
                 "rise": np.round(climb_alt - climb_alt[0], 1).tolist(),

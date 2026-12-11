@@ -329,8 +329,8 @@ def _describe_session(
     minutes = remainder // 60
     hr_part = ""
     if session.get("avg_heart_rate") is not None:
-        hr_part = f" · HR {int(session['avg_heart_rate'])}/{int(session.get('max_heart_rate') or 0)}"
+        hr_part = f", HR {int(session['avg_heart_rate'])}/{int(session.get('max_heart_rate') or 0)}"
     return (
-        f"“{name}” ({activity_type}) id {act_id} · "
-        f"{distance_km:.1f} km · +{ascent} m · {hours}h{minutes:02d}{hr_part}"
+        f"“{name}” ({activity_type}) id {act_id}: "
+        f"{distance_km:.1f} km, +{ascent} m, {hours}h{minutes:02d}{hr_part}"
     )

@@ -54,7 +54,7 @@ SOURCES: dict[str, DataSource] = {
             key="opentopomap",
             name="OpenTopoMap",
             attribution=(
-                "Map data: © OpenStreetMap contributors · DEM: SRTM, Sonny · "
+                "Map data: © OpenStreetMap contributors; DEM: SRTM, Sonny; "
                 "Map style: © OpenTopoMap (CC-BY-SA)"
             ),
             license="CC BY-SA 3.0 (style); ODbL (data)",
@@ -70,7 +70,7 @@ SOURCES: dict[str, DataSource] = {
         DataSource(
             key="openfreemap",
             name="OpenFreeMap vector tiles (OpenMapTiles schema)",
-            attribution="© OpenMapTiles · © OpenStreetMap contributors",
+            attribution="© OpenMapTiles, © OpenStreetMap contributors",
             license="ODbL 1.0 (data); OpenMapTiles schema under CC BY 4.0",
             url="https://openfreemap.org",
         ),
@@ -115,7 +115,7 @@ def on_screen_line(keys: Iterable[str]) -> str:
         line = SOURCES[key].attribution
         if line not in seen:
             seen.append(line)
-    return " · ".join(seen)
+    return "; ".join(seen)
 
 
 def write_credits(output: Path, keys: Iterable[str]) -> Path | None:

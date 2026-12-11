@@ -219,7 +219,7 @@ class ProgressMovieRenderer:
             effort = self._measurement(hardest["highest_effort"])
             effort_name = hardest["highest_effort_name"]
             figure.text(0.10 if not portrait else 0.09, 0.665,
-                        f"{effort} · {effort_name}" if effort_name else effort,
+                        f"{effort}, {effort_name}" if effort_name else effort,
                         color=self.theme.text_primary, fontsize=19, fontweight="bold")
             axis = figure.add_axes([chart_rect[0], 0.15, chart_rect[2], 0.40], facecolor=self.theme.canvas)
             values = [metrics["monthly_trimp"].get(row["month"], 0.0) for row in monthly]
@@ -266,7 +266,7 @@ class ProgressMovieRenderer:
                         ha="center", color=self.theme.text_primary,
                         fontsize=56 if not portrait else 48, fontweight="bold")
             figure.text(0.5, 0.50,
-                        f"{metrics['total_rides']} {self.i18n.text('unit.rides')}  ·  +{self.i18n.number(metrics['total_elev_m'])} m  ·  {self.i18n.number(metrics['total_hours'], 1)} h",
+                        f"{metrics['total_rides']} {self.i18n.text('unit.rides')}, +{self.i18n.number(metrics['total_elev_m'])} m, {self.i18n.number(metrics['total_hours'], 1)} h",
                         ha="center", color=self.theme.text_secondary, fontsize=17)
 
         figure.canvas.draw()

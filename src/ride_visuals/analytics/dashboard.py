@@ -94,10 +94,10 @@ class AnalyticsDashboardGenerator:
                  color=self.theme.text_primary, fontsize=28, fontweight="bold")
         subtitle = (
             f"{self.i18n.date(activities['start_date'].min())} — "
-            f"{self.i18n.date(activities['start_date'].max())}  ·  "
-            f"{metrics['total_rides']} {self.i18n.text('unit.rides')}  ·  "
-            f"{self.i18n.number(metrics['total_km'], 1)} km  ·  "
-            f"+{self.i18n.number(metrics['total_elev_m'])} m  ·  "
+            f"{self.i18n.date(activities['start_date'].max())}, "
+            f"{metrics['total_rides']} {self.i18n.text('unit.rides')}, "
+            f"{self.i18n.number(metrics['total_km'], 1)} km, "
+            f"+{self.i18n.number(metrics['total_elev_m'])} m, "
             f"{self.i18n.number(metrics['total_hours'], 1)} h"
         )
         fig.text(0.065, 0.875, subtitle, color=self.theme.text_muted, fontsize=15)

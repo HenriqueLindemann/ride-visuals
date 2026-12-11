@@ -326,7 +326,7 @@ class MapGenerator:
         ax.axis("off")
 
 
-        title = self.i18n.text("map.density.title") + (f" · {month}" if month else "")
+        title = self.i18n.text("map.density.title") + (f", {month}" if month else "")
         self._add_header(
             fig,
             title,

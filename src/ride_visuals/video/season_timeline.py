@@ -183,10 +183,10 @@ class SeasonTimelineVideoRenderer:
                             f"+{self.i18n.number(float(latest['elevation_gain_m']))} m",
                             f"{self.i18n.number(ride_speed, 1)} km/h",
                         ])
-                        footer_text = "  ·  ".join(footer_parts)
+                        footer_text = ", ".join(footer_parts)
                     else:
                         footer_text = (
-                            f"{self.i18n.date(current_date)}  ·  "
+                            f"{self.i18n.date(current_date)}, "
                             f"{self.i18n.text('timeline.waiting_first_ride')}"
                         )
                     footer_width = int(round(font.getlength(footer_text)))

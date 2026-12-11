@@ -72,7 +72,7 @@ def print_ingest_stats(stats: dict[str, Any]) -> None:
     print(f"  Total telemetry points:       {stats['total_points']:,}")
     print(
         "  Original files:               "
-        f"{stats['fit_count']} FIT · {stats['tcx_count']} TCX · {stats['gpx_count']} GPX"
+        f"{stats['fit_count']} FIT, {stats['tcx_count']} TCX, {stats['gpx_count']} GPX"
     )
     print(f"  Streams with heart rate:      {stats['with_hr_stream']}/{stats['ingested_activities']}")
     print(f"  Streams with measured speed:  {stats['with_speed_stream']}/{stats['ingested_activities']}")
